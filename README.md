@@ -1,1 +1,1 @@
-# NOMA-cooperative-LDPC-uplink-system
+# NOMA Cooperative LDPC Uplink System

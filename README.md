@@ -1,7 +1,5 @@
 # 📡 Cooperative NOMA Uplink System with LDPC Coding
 
-2. **Stadio 1 – Decodifica di U1 e controllo della sindrome:** Entrambe le stazioni base tentano la decodifica dell'utente dominante `$U_1$`, generando le stime locali `$`\hat{\mathbf{x}}_{11}`$` (presso `$`\mathrm{BS}_{1}`$`) e `$`\hat{\mathbf{x}}_{21}`$` (presso `$`\mathrm{BS}_{2}`$`), insieme ai rispettivi flag di convergenza binari `$`f_{11},f_{21}\in\{0,1\}`$` (`$0$` = sindrome nulla, `$1$` = errore rilevato).
-
 Simulazione e analisi delle prestazioni di un sistema di comunicazione **Uplink NOMA (Non-Orthogonal Multiple Access) Cooperativo** a due utenti assistito da codici **LDPC (Low-Density Parity-Check)**.
 
 ## 🎯 Panoramica del Progetto

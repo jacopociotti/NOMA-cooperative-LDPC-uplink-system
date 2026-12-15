@@ -24,7 +24,7 @@ Il sistema prevede due utenti — **Utente 1 ($U_{1}$, dominante)** e **Utente 2
 
 ### Funzionamento della Ricezione Cooperativa e SIC
 
-1. **Codifica e Trasmissione:** Ciascun utente codifica un blocco di $k = 64$ bit informativi $\mathbf{b}_{i}$ in una codeword $\mathbf{c}_{i}$ di lunghezza $n = 128$ bit, modulandola in simboli BPSK $x_{i}(l) \in \{-1, +1\}$. I segnali si sovrappongono nel dominio della potenza con fattore di allocazione $\beta \in [0, 1]$:
+1. **Codifica e Trasmissione:** Ciascun utente codifica un blocco di $k = 64$ bit informativi $\mathbf{b_i}$ in una codeword $\mathbf{c_i}$ di lunghezza $n = 128$ bit, modulandola in simboli BPSK $x_{i}(l) \in \{-1, +1\}$. I segnali si sovrappongono nel dominio della potenza con fattore di allocazione $\beta \in [0, 1]$:
 
 $$y_{j}(l) = \sqrt{(1-\beta)P}\, h_{1j}(l)x_{1}(l) + \sqrt{\beta P}\, h_{2j}(l)x_{2}(l) + n_{j}(l)$$
 

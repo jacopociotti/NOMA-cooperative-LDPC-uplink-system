@@ -28,7 +28,7 @@ Il sistema prevede due utenti — **Utente 1 ($U_{1}$, dominante)** e **Utente 2
 
 $$y_{j}(l) = \sqrt{(1-\beta)P}\, h_{1j}(l)x_{1}(l) + \sqrt{\beta P}\, h_{2j}(l)x_{2}(l) + n_{j}(l)$$
 
-2. **Stadio 1 – Decodifica di $U_{1}$ e Controllo Sindrome:** Entrambe le stazioni base tentano la decodifica dell'utente dominante $U_{1}$, generando le stime locali $\hat{\mathbf{x}}_{11}$ (presso $\mathrmBS_1$) e $\hat{\mathbf{x}}_{21}$ (presso $\mathrm{BS}_{2}$) insieme ai rispettivi flag di convergenza binari $f_{11}, f_{21} \in \{0, 1\}$ ($0$ = sindrome nulla, $1$ = errore rilevato).
+2. **Stadio 1 – Decodifica di $U_{1}$ e Controllo Sindrome:** Entrambe le stazioni base tentano la decodifica dell'utente dominante $U_{1}$, generando le stime locali $\hat{mathbf{x_{11}}}$ (presso $\mathrmBS_1$) e $\hat{\mathbf{x}}_{21}$ (presso $\mathrm{BS}_{2}$) insieme ai rispettivi flag di convergenza binari $f_{11}, f_{21} \in \{0, 1\}$ ($0$ = sindrome nulla, $1$ = errore rilevato).
 
 3. **Attivazione della Cooperazione:** Se $\mathrm{BS}_{1}$ fallisce la decodifica ($f_{11} = 1$) mentre $\mathrm{BS}_{2}$ converge correttamente ($f_{21} = 0$), $\mathrm{BS}_{2}$ inoltra la propria stima $\hat{\mathbf{x}}_{21}$ a $\mathrm{BS}_{1}$. In tutti gli altri casi, $\mathrm{BS}_{1}$ prosegue utilizzando la propria stima locale $\hat{\mathbf{x}}_{11}$.
 

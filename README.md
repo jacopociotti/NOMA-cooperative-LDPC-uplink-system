@@ -32,7 +32,7 @@ $$y_{j}(l) = \sqrt{(1-\beta)P}\, h_{1j}(l)x_{1}(l) + \sqrt{\beta P}\, h_{2j}(l)x
 
 3. **Attivazione della Cooperazione:** Se $\mathrm{BS_1}$ fallisce la decodifica ($f_{11} = 1$) mentre $\mathrm{BS_2}$ converge correttamente ($f_{21} = 0$), $\mathrm{BS_2}$ inoltra la propria stima $\hat{x} _ {21}$ a $\mathrm{BS_1}$. In tutti gli altri casi, $\mathrm{BS_1}$ prosegue utilizzando la propria stima locale $\hat{x}_{11}$.
 
-4. **Stadio 2 – Cancellazione dell'Interferenza (SIC) e Decodifica di $U_{2}$:** Presso $\mathrm{BS}_{1}$, il contributo stimato dell'utente dominante viene sottratto dal segnale ricevuto per ottenere il segnale residuo $y'(l)$, da cui viene infine decodificato il messaggio dell'utente debole $U_{2}$:
+4. **Stadio 2 – Cancellazione dell'Interferenza (SIC) e Decodifica di $U_{2}$:** Presso $\mathrm{BS_1}$, il contributo stimato dell'utente dominante viene sottratto dal segnale ricevuto per ottenere il segnale residuo $y'(l)$, da cui viene infine decodificato il messaggio dell'utente debole $U_{2}$:
 
 $$y'(l) = \begin{cases} y_{1}(l) - \sqrt{(1-\beta)P}\, h_{11}(l)\hat{x}_{21}(l) & \text{se } (f_{11}, f_{21}) = (1, 0) \\ y_{1}(l) - \sqrt{(1-\beta)P}\, h_{11}(l)\hat{x}_{11}(l) & \text{altrimenti} \end{cases}$$
 

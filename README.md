@@ -31,7 +31,7 @@ Il sistema prevede due utenti — **Utente 1 ($U_1$, dominante)** e **Utente 2 (
 
 ### Funzionamento della Ricezione Cooperativa e SIC
 1. **Codifica e Trasmissione:** Ciascun utente codifica un blocco di $k = 64$ bit informativi $\mathbf{b}_i$ in una codeword $\mathbf{c}_i$ di lunghezza $n = 128$ bit, modulandola in simboli BPSK $x_i(l) \in \{-1, +1\}$. I segnali si sovrappongono nel dominio della potenza con fattore di allocazione $\beta \in [0, 1]$:
-   $$y_j(l) = \sqrt{(1-\beta)P}\, h_{1j}(l)x_1(l) + \sqrt{\beta P}\, h_{2j}(l)x_2(l) + n_j(l)$$
+   $y_j(l) = \sqrt{(1-\beta)P}\, h_{1j}(l)x_1(l) + \sqrt{\beta P}\, h_{2j}(l)x_2(l) + n_j(l)$
 2. **Stadio 1 – Decodifica di $U_1$ e Controllo Sindrome:** Entrambe le stazioni base tentano la decodifica dell'utente dominante $U_1$, generando le stime locali $\hat{\mathbf{x}}_{11}$ (presso $\text{BS}_1$) e $\hat{\mathbf{x}}_{21}$ (presso $\text{BS}_2$) insieme ai rispettivi flag di convergenza binari $f_{11}, f_{21} \in \{0, 1\}$ ($0$ = sindrome nulla, $1$ = errore rilevato).
 3. **Attivazione della Cooperazione:** Se $\text{BS}_1$ fallisce la decodifica ($f_{11} = 1$) mentre $\text{BS}_2$ converge correttamente ($f_{21} = 0$), $\text{BS}_2$ inoltra la propria stima $\hat{\mathbf{x}}_{21}$ a $\text{BS}_1$. In tutti gli altri casi, $\text{BS}_1$ prosegue utilizzando la propria stima locale $\hat{\mathbf{x}}_{11}$.
 4. **Stadio 2 – Cancellazione dell'Interferenza (SIC) e Decodifica di $U_2$:** Presso $\text{BS}_1$, il contributo stimato dell'utente dominante viene sottratto dal segnale ricevuto per ottenere il segnale residuo $y'(l)$, da cui viene infine decodificato il messaggio dell'utente debole $U_2$.

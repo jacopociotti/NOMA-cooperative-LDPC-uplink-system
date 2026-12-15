@@ -15,7 +15,7 @@ Per contrastare l'interferenza reciproca e il degrado dovuto al fading, l'archit
 
 ## 🏗️ Modello di Sistema
 
-Il sistema prevede due utenti — **Utente 1 ($U_1$, dominante)** e **Utente 2 ($U_2$, debole)** — che comunicano in uplink con due stazioni base: una stazione base target ($\mathrm{BS}_1$) e una stazione base cooperante ($\mathrm{BS}_2$), quest'ultima caratterizzata da un rapporto segnale-rumore medio superiore di $3\text{ dB}$ e priva dell'interferenza di $U_2$ ($h_{22} = 0$).
+Il sistema prevede due utenti — **Utente 1 ($U_1$, dominante)** e **Utente 2 ($U_2$, debole)** — che comunicano in uplink con due stazioni base: una stazione base target ($\mathrm{BS}_1$) e una stazione base cooperante ($\mathrm{BS}_2$}, quest'ultima caratterizzata da un rapporto segnale-rumore medio superiore di $3\text{ dB}$ e priva dell'interferenza di $U_2$ ($h_{22} = 0$).
 
 <p align="center">
   <img src="images/modello.png" alt="Modello del sistema NOMA cooperativo" width="650">
